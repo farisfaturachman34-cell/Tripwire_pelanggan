@@ -1,0 +1,1002 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paket Dessert Hemat | DessertBloom</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --pink: #F48FB1;
+            --pink-dark: #EC407A;
+            --pink-soft: #FFF0F5;
+            --pink-light: #FCE4EC;
+            --white: #FFFFFF;
+            --brown: #6D3B48;
+            --text: #754B57;
+            --muted: #A17B87;
+            --border: #F8C9D9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: #FFF9FB;
+            color: var(--text);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #FCE4EC;
+        }
+
+        .navbar {
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 900;
+            color: var(--pink-dark);
+        }
+
+        .logo span {
+            color: var(--brown);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .nav-links a:hover {
+            color: var(--pink-dark);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 50px;
+            background: var(--pink-dark);
+            color: white;
+            font-weight: 800;
+            border: none;
+            cursor: pointer;
+            transition: .3s;
+            font-family: inherit;
+        }
+
+        .btn:hover {
+            background: #D81B60;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px #EC407A40;
+        }
+
+        .btn-outline {
+            background: white;
+            color: var(--pink-dark);
+            border: 2px solid var(--pink);
+        }
+
+        .btn-outline:hover {
+            background: var(--pink-soft);
+            color: var(--pink-dark);
+        }
+
+        /* HERO */
+
+        .hero {
+            background: linear-gradient(135deg, #FFF0F5, #FCE4EC, #FFF8FB);
+            padding: 75px 0;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: white;
+            color: var(--pink-dark);
+            padding: 10px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            border: 1px solid var(--border);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            color: var(--brown);
+            font-size: 52px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: var(--pink-dark);
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            color: #916B77;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 35px;
+            box-shadow: 0 20px 50px #D77A9B35;
+        }
+
+        .floating-card {
+            position: absolute;
+            top: 25px;
+            right: -15px;
+            background: white;
+            padding: 18px 22px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px #00000010;
+        }
+
+        .floating-card strong {
+            color: var(--pink-dark);
+            font-size: 20px;
+        }
+
+        /* PROMO */
+
+        .promo-strip {
+            background: var(--pink-dark);
+            color: white;
+            text-align: center;
+            padding: 17px;
+            font-weight: 800;
+            letter-spacing: .3px;
+        }
+
+        /* SECTION */
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--brown);
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .section-title p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            color: var(--muted);
+        }
+
+        /* MENU */
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 25px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: 0 8px 25px #EC407A08;
+            transition: .3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 30px #EC407A15;
+        }
+
+        .menu-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .menu-info {
+            padding: 25px;
+        }
+
+        .menu-info h3 {
+            color: var(--brown);
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .menu-info p {
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .menu-price {
+            color: var(--pink-dark);
+            font-size: 23px;
+            font-weight: 900;
+        }
+
+        .menu-old-price {
+            color: #BDA3AC;
+            font-size: 14px;
+            text-decoration: line-through;
+            margin-left: 8px;
+        }
+
+        .menu-info .btn {
+            width: 100%;
+            text-align: center;
+            margin-top: 18px;
+        }
+
+        /* PACKAGE */
+
+        .package-section {
+            background: var(--pink-soft);
+        }
+
+        .package-card {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            border-radius: 30px;
+            overflow: hidden;
+            border: 2px solid var(--pink);
+            box-shadow: 0 15px 40px #EC407A15;
+        }
+
+        .package-header {
+            background: linear-gradient(135deg, #F48FB1, #EC407A);
+            padding: 35px;
+            text-align: center;
+            color: white;
+        }
+
+        .package-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .package-body {
+            padding: 35px;
+        }
+
+        .price {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .old-price {
+            color: #BDA3AC;
+            text-decoration: line-through;
+        }
+
+        .new-price {
+            color: var(--pink-dark);
+            font-size: 45px;
+            font-weight: 900;
+        }
+
+        .package-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .package-list li {
+            padding: 13px 0;
+            border-bottom: 1px solid #FCE4EC;
+            font-size: 15px;
+        }
+
+        .package-list li::before {
+            content: "♡ ";
+            color: var(--pink-dark);
+            font-weight: 900;
+        }
+
+        .package-body .btn {
+            display: block;
+            text-align: center;
+            width: 100%;
+            padding: 17px;
+            font-size: 16px;
+        }
+
+        .note {
+            text-align: center;
+            font-size: 13px;
+            margin-top: 15px;
+            color: var(--muted);
+        }
+
+        /* BENEFITS */
+
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: .3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .benefit-icon {
+            width: 75px;
+            height: 75px;
+            margin: 0 auto 20px;
+            background: var(--pink-soft);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            font-size: 34px;
+        }
+
+        .benefit-card h3 {
+            color: var(--brown);
+            margin-bottom: 12px;
+        }
+
+        .benefit-card p {
+            line-height: 1.7;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* STEPS */
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .step {
+            text-align: center;
+            padding: 25px;
+            background: white;
+            border-radius: 22px;
+            border: 1px solid var(--border);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--pink-dark);
+            color: white;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            font-weight: 900;
+            font-size: 20px;
+            margin: 0 auto 15px;
+        }
+
+        .step h3 {
+            margin-bottom: 10px;
+            color: var(--brown);
+        }
+
+        .step p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--muted);
+        }
+
+        /* FAQ */
+
+        .faq {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        details {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 17px;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 800;
+            color: var(--brown);
+        }
+
+        details p {
+            margin-top: 15px;
+            line-height: 1.8;
+            color: var(--muted);
+        }
+
+        /* CTA */
+
+        .cta {
+            background: linear-gradient(135deg, #F48FB1, #EC407A);
+            text-align: center;
+            color: white;
+            padding: 70px 20px;
+        }
+
+        .cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .cta .btn {
+            background: white;
+            color: var(--pink-dark);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #6D3B48;
+            color: white;
+            padding: 40px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        footer h3 {
+            margin-bottom: 15px;
+        }
+
+        footer p, footer a {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #FCE4EC;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #FFFFFF30;
+            padding-top: 20px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 42px;
+            }
+
+            .hero-image img {
+                height: 350px;
+            }
+
+            .menu-grid,
+            .benefit-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .nav-links {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .nav-links .btn {
+                padding: 10px 14px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            h1 {
+                font-size: 35px;
+            }
+
+            .section-title h2 {
+                font-size: 30px;
+            }
+
+            .menu-grid,
+            .benefit-grid,
+            .steps,
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 55px 0;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .package-body {
+                padding: 25px;
+            }
+
+            .new-price {
+                font-size: 35px;
+            }
+
+            .floating-card {
+                right: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="container navbar">
+        <a href="#" class="logo">Dessert<span>Bloom</span> ♡</a>
+
+        <div class="nav-links">
+            <a href="#menu">Menu</a>
+            <a href="#promo">Promo</a>
+            <a href="#cara">Cara Pesan</a>
+            <a href="#promo" class="btn">Pesan Sekarang</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="container hero-content">
+
+        <div>
+            <span class="badge">♡ Sweet Treats Special Offer</span>
+
+            <h1>Manisnya Dessert, <span>Hematnya Harga!</span></h1>
+
+            <p>
+                Nikmati dessert favorit kamu tanpa harus mengeluarkan
+                banyak uang. Temukan berbagai pilihan dessert lezat
+                dengan paket hemat spesial dari DessertBloom.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#promo" class="btn">Lihat Promo ♡</a>
+                <a href="#menu" class="btn btn-outline">Jelajahi Menu</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1000&q=85"
+                 alt="Dessert manis">
+
+            <div class="floating-card">
+                <strong>Sweet Deal ♡</strong>
+                <p>Lebih hemat, lebih bahagia!</p>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<!-- PROMO BANNER -->
+<div class="promo-strip">
+    ♡ PROMO SPESIAL! DAPATKAN PAKET DESSERT HEMAT ♡
+</div>
+
+<!-- MENU -->
+<section id="menu">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Temukan Dessert Favoritmu</h2>
+            <p>
+                Berbagai dessert lezat dengan tampilan cantik
+                dan rasa yang bikin kamu ingin mencoba lagi.
+            </p>
+        </div>
+
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85"
+                     alt="Cake cokelat">
+
+                <div class="menu-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>
+                        Cake lembut dengan rasa cokelat yang kaya
+                        dan topping manis.
+                    </p>
+
+                    <span class="menu-price">Rp15.000</span>
+                    <span class="menu-old-price">Rp20.000</span>
+
+                    <a href="#promo" class="btn">Pilih Dessert</a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85"
+                     alt="Dessert pudding">
+
+                <div class="menu-info">
+                    <h3>Sweet Pudding</h3>
+                    <p>
+                        Pudding lembut dengan berbagai pilihan
+                        rasa dan topping.
+                    </p>
+
+                    <span class="menu-price">Rp12.000</span>
+                    <span class="menu-old-price">Rp16.000</span>
+
+                    <a href="#promo" class="btn">Pilih Dessert</a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=85"
+                     alt="Ice cream">
+
+                <div class="menu-info">
+                    <h3>Mini Dessert Box</h3>
+                    <p>
+                        Dessert box mini dengan kombinasi rasa
+                        manis dan creamy.
+                    </p>
+
+                    <span class="menu-price">Rp15.000</span>
+                    <span class="menu-old-price">Rp20.000</span>
+
+                    <a href="#promo" class="btn">Pilih Dessert</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PAKET PROMO -->
+<section class="package-section" id="promo">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Paket Hemat Spesial Untukmu ♡</h2>
+            <p>
+                Nikmati lebih dari satu dessert dengan harga
+                yang lebih hemat melalui paket spesial.
+            </p>
+        </div>
+
+        <div class="package-card">
+
+            <div class="package-header">
+                <h2>Paket Dessert Hemat</h2>
+                <p>♡ Sweet Combo Special ♡</p>
+            </div>
+
+            <div class="package-body">
+
+                <div class="price">
+                    <p class="old-price">Harga normal Rp30.000</p>
+                    <p class="new-price">Rp25.000</p>
+                    <p>Hemat Rp5.000!</p>
+                </div>
+
+                <ul class="package-list">
+                    <li>2 mini dessert pilihan</li>
+                    <li>Bebas memilih varian sesuai menu yang tersedia</li>
+                    <li>Harga lebih hemat dibanding pembelian satuan</li>
+                    <li>Bonus voucher promo untuk pembelian berikutnya</li>
+                    <li>Pemesanan mudah melalui website</li>
+                    <li>Mendapatkan kode pesanan untuk cek status</li>
+                </ul>
+
+                <a href="#pesan" class="btn">Pesan Paket Dessert Hemat ♡</a>
+
+                <p class="note">
+                    *Pilihan dessert mengikuti ketersediaan produk toko.
+                    Harga dan bonus merupakan contoh penawaran.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Kenapa Harus Coba Paket Ini?</h2>
+            <p>
+                Cara menyenangkan untuk menikmati dessert
+                favorit tanpa menguras dompet.
+            </p>
+        </div>
+
+        <div class="benefit-grid">
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🍓</div>
+                <h3>Lebih Hemat</h3>
+                <p>
+                    Dapatkan beberapa dessert dengan harga
+                    paket yang lebih terjangkau.
+                </p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🍰</div>
+                <h3>Banyak Pilihan</h3>
+                <p>
+                    Temukan berbagai varian dessert dari
+                    toko-toko yang tersedia.
+                </p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">💗</div>
+                <h3>Mudah Memesan</h3>
+                <p>
+                    Pilih produk, isi formulir pemesanan,
+                    dan simpan kode pesanan kamu.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CARA PESAN -->
+<section style="background:white;" id="cara">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Pesan Dessert dengan Mudah</h2>
+            <p>
+                Hanya beberapa langkah untuk mendapatkan
+                dessert manis kesukaanmu.
+            </p>
+        </div>
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Pilih Dessert</h3>
+                <p>Temukan toko dan pilih dessert yang kamu inginkan.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Isi Form Pesanan</h3>
+                <p>Masukkan nama, kontak, dan detail pesanan.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Konfirmasi</h3>
+                <p>Periksa pesanan dan lakukan konfirmasi kepada toko.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Cek Pesanan</h3>
+                <p>Gunakan kode pesanan untuk melihat status pesanan.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--pink-soft);">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Pertanyaan yang Sering Ditanyakan</h2>
+        </div>
+
+        <div class="faq">
+
+            <details>
+                <summary>Apa isi Paket Dessert Hemat?</summary>
+                <p>
+                    Paket ini berisi 2 mini dessert pilihan
+                    dengan harga yang lebih hemat dibanding
+                    pembelian satuan.
+                </p>
+            </details>
+
+            <details>
+                <summary>Apakah saya dapat memilih rasa dessert?</summary>
+                <p>
+                    Pelanggan dapat memilih varian sesuai
+                    pilihan menu dan ketersediaan produk
+                    dari toko dessert.
+                </p>
+            </details>
+
+            <details>
+                <summary>Bagaimana cara memesan?</summary>
+                <p>
+                    Pelanggan memilih produk, mengisi formulir
+                    pemesanan, kemudian melakukan konfirmasi
+                    sesuai instruksi toko.
+                </p>
+            </details>
+
+            <details>
+                <summary>Bagaimana cara mengetahui status pesanan?</summary>
+                <p>
+                    Setelah pesanan dibuat, pelanggan akan
+                    mendapatkan kode pesanan yang dapat
+                    digunakan untuk mengecek status pesanan.
+                </p>
+            </details>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="pesan">
+    <h2>Yuk, Nikmati Manisnya Hari Ini! ♡</h2>
+    <p>
+        Jangan lewatkan paket dessert hemat yang cocok
+        untuk menemani waktu santai, belajar, atau berkumpul.
+    </p>
+
+    <a href="#" class="btn" onclick="pesanDessert(); return false;">
+        Pesan Paket Dessert Hemat
+    </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <div class="footer-content">
+
+            <div>
+                <h3>DessertBloom ♡</h3>
+                <p>
+                    Temukan berbagai dessert lezat dari
+                    toko dessert pilihan melalui platform
+                    pemesanan dessert yang praktis.
+                </p>
+            </div>
+
+            <div>
+                <h3>Menu</h3>
+                <p><a href="#menu">Pilihan Dessert</a></p>
+                <p><a href="#promo">Paket Promo</a></p>
+                <p><a href="#cara">Cara Pemesanan</a></p>
+            </div>
+
+            <div>
+                <h3>Kontak</h3>
+                <p>WhatsApp: 082167885433</p>
+                <p>Email: dessertbloom@email.com</p>
+                <p>Instagram: @dessertbloom</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 DessertBloom. Made with love and sweetness ♡
+        </div>
+
+    </div>
+</footer>
+
+<script>
+    function pesanDessert() {
+        alert(
+            "Terima kasih! Silakan lanjutkan ke halaman pemesanan " +
+            "untuk memilih toko dan dessert favorit kamu."
+        );
+    }
+</script>
+
+</body>
+</html>
